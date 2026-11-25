@@ -1,4 +1,4 @@
-# Regime Check — Indikator Rezim Market DLMM Meteora
+# Market Check — Indikator Kondisi Market DLMM Meteora
 
 Mengukur berapa pool DLMM yang lolos filter discovery bot Meridian, lalu
 mengklasifikasikan market: **sepi / normal / ramai** — beserta
@@ -9,7 +9,7 @@ Telegram (bot terpisah) dan disimpan ke repo sebagai riwayat.
 
 | Mode | Jadwal | Isi |
 |---|---|---|
-| **Harian** | Tiap hari 08:00 WIB | Snapshot hari ini: rezim + hitungan + rekomendasi hari ini + perbandingan vs kemarin |
+| **Harian** | Tiap hari 08:00 WIB | Snapshot hari ini: kondisi + hitungan + rekomendasi hari ini + perbandingan vs kemarin |
 | **Mingguan** | Minggu 09:00 WIB | Tren 7 hari terakhir + **rekomendasi filter minggu ini** |
 
 ## Yang diukur — dan yang TIDAK
@@ -24,7 +24,7 @@ sama dengan bot, `tools/screening.js` / `discoverPools`):**
 | Cuma longgar vol | vol ≥ 2000 | Tuas mana yang mengikat |
 | Cuma longgar rasio | rasio ≥ 0.1 | Tuas mana yang mengikat |
 
-**Klasifikasi rezim** (berdasar jumlah pool yang lolos filter **ketat**):
+**Klasifikasi kondisi** (berdasar jumlah pool yang lolos filter **ketat**):
 
 - **Sepi** — 0–2 pool. Bot kelaparan kandidat.
 - **Normal** — 3–7 pool. Cukup pilihan.
@@ -32,7 +32,7 @@ sama dengan bot, `tools/screening.js` / `discoverPools`):**
 
 **Rekomendasi filter:**
 
-- **Harian:** berdasar rezim hari ini saja. Ini snapshot — **bukan
+- **Harian:** berdasar hari ini saja. Ini snapshot — **bukan
   perintah ubah config**. Kalau hari ini sepi, teksnya bilang
   pertimbangkan longgarkan, tapi ingatkan untuk memakai rekomendasi
   mingguan sebagai keputusan.
@@ -44,7 +44,7 @@ sama dengan bot, `tools/screening.js` / `discoverPools`):**
 
 **TIDAK diukur / TIDAK dijanjikan:**
 
-- Bukan sinyal profit. Ini indikator rezim, bukan prediksi.
+- Bukan sinyal profit. Ini indikator kondisi, bukan prediksi.
 - Hitungannya level discovery — sebelum screening mendalam bot (GMGN,
   narasi Jupiter, smart wallet, gerbang kandidat tunggal). Jumlah akhir
   kandidat bot bisa lebih kecil.
@@ -54,12 +54,12 @@ sama dengan bot, `tools/screening.js` / `discoverPools`):**
 
 **Alert:**
 
-- **Rezim berubah (harian):** kalau rezim hari ini beda dari kemarin,
-  laporan harian + pesan Telegram menandai `PERHATIAN: Rezim berubah:
-  normal -> sepi.` (atau sebaliknya). Kalau rezimnya sama, tidak ada
+- **Kondisi berubah (harian):** kalau kondisi hari ini beda dari kemarin,
+  laporan harian + pesan Telegram menandai `PERHATIAN: Kondisi berubah:
+  normal -> sepi.` (atau sebaliknya). Kalau kondisinya sama, tidak ada
   alert.
 - **Gagal (harian + mingguan):** kalau pengecekan sendiri gagal (misal API
-  Meteora down), bot Telegram mengirim pesan singkat `Regime check GAGAL
+  Meteora down), bot Telegram mengirim pesan singkat `Cek market GAGAL
   ...` supaya kegagalan tidak diam-diam. Kalau token belum diisi, tidak
   ada yang dikirim — kegagalan tetap terlihat dari workflow yang merah di
   tab Actions. (Kalau pengiriman laporan yang gagal, alert ini tidak
@@ -109,7 +109,7 @@ Repo → Settings → Secrets and variables → Actions → New repository secre
 
 ### 4. Tes
 
-Repo → Actions → Regime check — daily (atau weekly) → Run workflow →
+Repo → Actions → Market check — daily (atau weekly) → Run workflow →
 Run workflow. Tunggu selesai, lalu cek: laporan muncul di
 `regime-report.md`, dan (kalau Secrets diisi) pesan masuk ke Telegram.
 

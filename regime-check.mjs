@@ -1,7 +1,7 @@
-// regime-check.mjs v2 — Indikator rezim market DLMM Meteora (sepi / normal / ramai).
+// regime-check.mjs v2 — Indikator kondisi market DLMM Meteora (sepi / normal / ramai).
 //
 // Dua mode (env REGIME_MODE):
-//   daily  — snapshot hari ini: rezim + hitungan + rekomendasi hari ini.
+//   daily  — snapshot hari ini: kondisi + hitungan + rekomendasi hari ini.
 //            Jalan tiap hari 08:00 WIB. Rekomendasi harian BUKAN perintah
 //            ubah config — keputusan config memakai rekomendasi mingguan.
 //   weekly — rangkuman minggu: tren 7 hari terakhir (dari histori run
@@ -74,7 +74,7 @@ const BASE_FILTERS = [
 const STRICT = { minVolume: 5000, minFeeActiveTvlRatio: 0.3 };
 const LOOSE = { minVolume: 2000, minFeeActiveTvlRatio: 0.1 };
 
-// --- Klasifikasi rezim (berdasar jumlah pool yang lolos filter KETAT) ---
+// --- Klasifikasi kondisi (berdasar jumlah pool yang lolos filter KETAT) ---
 // <3  = sepi  (bot kelaparan kandidat -> pertimbangkan longgarkan)
 // 3-7 = normal (cukup pilihan -> pertahankan)
 // >=8 = ramai (banyak pilihan -> pertahankan, bot bisa pilih-pilih)
@@ -88,7 +88,7 @@ const STATE_PATH = "regime-state.json";
 const REPORT_PATH = "regime-report.md";
 
 function log(msg) {
-  console.log(`[regime-check ${new Date().toISOString()}] ${msg}`);
+  console.log(`[market-check ${new Date().toISOString()}] ${msg}`);
 }
 
 function buildFilters(minVolume, minFeeActiveTvlRatio) {
@@ -104,7 +104,7 @@ async function fetchDiscoveryPage(minVolume, minFeeActiveTvlRatio) {
   for (let attempt = 1; attempt <= 2; attempt++) {
     try {
       const res = await fetch(url, {
-        headers: { "User-Agent": "regime-check/2.0" },
+        headers: { "User-Agent": "market-check/2.0" },
         signal: AbortSignal.timeout(FETCH_TIMEOUT_MS),
       });
       if (!res.ok) throw new Error(`Discovery API ${res.status} ${res.statusText}`);
@@ -134,14 +134,14 @@ export function classifyRegime(strictCount) {
   return "normal";
 }
 
-// Teks alert kalau rezim berubah vs run harian sebelumnya.
-// null kalau tidak ada pembanding atau rezimnya sama.
+// Teks alert kalau kondisi berubah vs run harian sebelumnya.
+// null kalau tidak ada pembanding atau kondisinya sama.
 export function regimeChangeText(prevRegime, regime) {
   if (!prevRegime || !regime || prevRegime === regime) return null;
-  return `PERHATIAN: Rezim berubah: ${prevRegime} -> ${regime}.`;
+  return `PERHATIAN: Kondisi berubah: ${prevRegime} -> ${regime}.`;
 }
 
-// Rekomendasi HARIAN — berdasar rezim hari ini saja. Ini snapshot, bukan
+// Rekomendasi HARIAN — berdasar hari ini saja. Ini snapshot, bukan
 // perintah ubah config. Keputusan config memakai rekomendasi mingguan.
 export function dailyRecommendation(regime, looseCount) {
   if (regime === "sepi") {
@@ -206,7 +206,7 @@ export function weeklyRecommendation(week, todayRegime, looseCount) {
       minFeeActiveTvlRatio: LOOSE.minFeeActiveTvlRatio,
       text:
         `REKOMENDASI FILTER MINGGU INI: LONGGARKAN ke minVolume ${LOOSE.minVolume} + rasio fee ${LOOSE.minFeeActiveTvlRatio}. ` +
-        `Alasan: ${week.coldDays} dari ${week.days} hari terakhir rezim SEPI (median ketat ${week.medianStrict} pool). ` +
+        `Alasan: ${week.coldDays} dari ${week.days} hari terakhir SEPI (median ketat ${week.medianStrict} pool). ` +
         `Di level longgar, ${looseCount} pool lolos hari ini. Keputusan tetap di tangan kamu — ` +
         `jangan longgarkan gerbang keamanan (wash/rugpull/top-10/bot-holder).`,
     };
@@ -326,8 +326,8 @@ async function main() {
   if (mode === "weekly") {
     const week = summarizeWeek(dailyEntries);
     rec = weeklyRecommendation(week, regime, looseCount);
-    reportLines.push(`Rezim market DLMM — MINGGUAN — ${fmtDate(now)} (WIB)`);
-    reportLines.push(`Rezim hari ini: ${regime.toUpperCase()} (timeframe ${TIMEFRAME})`);
+    reportLines.push(`Market DLMM — MINGGUAN — ${fmtDate(now)} (WIB)`);
+    reportLines.push(`Hari ini: ${regime.toUpperCase()} (timeframe ${TIMEFRAME})`);
     reportLines.push(``);
     reportLines.push(`Tren 7 hari terakhir (${week.days} hari tercatat):`);
     reportLines.push(`- Hari sepi: ${week.coldDays} | normal: ${week.normalDays} | ramai: ${week.hotDays}`);
@@ -355,7 +355,7 @@ async function main() {
     reportLines.push(``);
     reportLines.push(rec.text);
 
-    telegramLines.push(`Rezim market DLMM — MINGGUAN — ${fmtDate(now)}`);
+    telegramLines.push(`Market DLMM — MINGGUAN — ${fmtDate(now)}`);
     telegramLines.push(`Hari ini: ${regime.toUpperCase()} | Ketat: ${strictCount} pool | Longgar: ${looseCount} pool`);
     if (week.days > 0) {
       telegramLines.push(`Minggu ini: ${week.coldDays} hari sepi / ${week.days} hari (median ketat ${week.medianStrict})`);
@@ -368,8 +368,8 @@ async function main() {
   } else {
     rec = dailyRecommendation(regime, looseCount);
     const changeText = regimeChangeText(prevDaily?.regime, regime);
-    reportLines.push(`Rezim market DLMM — HARIAN — ${fmtDate(now)} (WIB)`);
-    reportLines.push(`Rezim: ${regime.toUpperCase()} (timeframe ${TIMEFRAME})`);
+    reportLines.push(`Market DLMM — HARIAN — ${fmtDate(now)} (WIB)`);
+    reportLines.push(`Kondisi: ${regime.toUpperCase()} (timeframe ${TIMEFRAME})`);
     if (changeText) reportLines.push(changeText);
     reportLines.push(``);
     reportLines.push(`Pool lolos filter:`);
@@ -390,7 +390,7 @@ async function main() {
       reportLines.push(``);
       reportLines.push(
         `Dibanding kemarin (${prevDaily.runAt ? fmtDay(new Date(prevDaily.runAt)) : "?"}): ` +
-          `ketat ${prevDaily.strictCount} -> ${strictCount} (${sign}${delta}), rezim ${prevDaily.regime || "?"} -> ${regime}.`
+          `ketat ${prevDaily.strictCount} -> ${strictCount} (${sign}${delta}), ${prevDaily.regime || "?"} -> ${regime}.`
       );
     } else {
       reportLines.push(``);
@@ -399,8 +399,8 @@ async function main() {
     reportLines.push(``);
     reportLines.push(`Rekomendasi hari ini: ${rec.text}`);
 
-    telegramLines.push(`Rezim market DLMM — HARIAN — ${fmtDate(now)}`);
-    telegramLines.push(`Rezim: ${regime.toUpperCase()} | Ketat: ${strictCount} pool | Longgar: ${looseCount} pool`);
+    telegramLines.push(`Market DLMM — HARIAN — ${fmtDate(now)}`);
+    telegramLines.push(`Kondisi: ${regime.toUpperCase()} | Ketat: ${strictCount} pool | Longgar: ${looseCount} pool`);
     if (changeText) telegramLines.push(changeText);
     telegramLines.push(`(vol>=${LOOSE.minVolume} saja: ${volLooseCount} | rasio>=${LOOSE.minFeeActiveTvlRatio} saja: ${ratioLooseCount})`);
     if (topPools.length > 0) {
@@ -411,7 +411,7 @@ async function main() {
   }
 
   reportLines.push(``);
-  reportLines.push(`Catatan: ini indikator rezim, bukan sinyal profit. Hitungan di atas adalah level discovery (sebelum screening mendalam bot: GMGN, narasi, smart wallet, dan gerbang kandidat tunggal).`);
+  reportLines.push(`Catatan: ini indikator kondisi, bukan sinyal profit. Hitungan di atas adalah level discovery (sebelum screening mendalam bot: GMGN, narasi, smart wallet, dan gerbang kandidat tunggal).`);
 
   const report = reportLines.join("\n");
   const telegramText = telegramLines.join("\n");
@@ -431,7 +431,7 @@ async function main() {
   const history = [...state.history, entry].slice(-HISTORY_MAX);
   const newState = { history, lastRun: entry };
   writeFileSync(STATE_PATH, JSON.stringify(newState, null, 2) + "\n");
-  const md = `# Rezim market DLMM — ${mode === "weekly" ? "MINGGUAN" : "HARIAN"} — ${fmtDate(now)} (WIB)\n\n\`\`\`\n${report}\n\`\`\`\n\n_Diperbarui otomatis oleh GitHub Actions (regime-check)._\n`;
+  const md = `# Market DLMM — ${mode === "weekly" ? "MINGGUAN" : "HARIAN"} — ${fmtDate(now)} (WIB)\n\n\`\`\`\n${report}\n\`\`\`\n\n_Diperbarui otomatis oleh GitHub Actions (market-check)._\n`;
   writeFileSync(REPORT_PATH, md);
   log(`laporan ditulis ke ${REPORT_PATH} + ${STATE_PATH}`);
 
@@ -449,7 +449,7 @@ async function main() {
   } catch (error) {
     // Laporan sudah tersimpan di file; gagal kirim Telegram tidak boleh
     // menghapus hasil run — tapi beri kode keluar gagal supaya terlihat.
-    console.error(`[regime-check] GAGAL kirim Telegram: ${error.message}`);
+    console.error(`[market-check] GAGAL kirim Telegram: ${error.message}`);
     process.exitCode = 1;
   }
 }
@@ -465,13 +465,13 @@ async function sendFailureAlert(error) {
   const chatId = process.env.REGIME_CHAT_ID || "";
   if (!token || !chatId) return false;
   const mode = (process.env.REGIME_MODE || "daily").toLowerCase() === "weekly" ? "weekly" : "daily";
-  const text = `Regime check GAGAL (${mode}) — ${fmtDate(new Date())}: ${error.message}. Laporan tidak terkirim.`;
+  const text = `Cek market GAGAL (${mode}) — ${fmtDate(new Date())}: ${error.message}. Laporan tidak terkirim.`;
   try {
     await sendTelegram(token, chatId, text);
     log("alert gagal terkirim ke Telegram.");
     return true;
   } catch (alertError) {
-    console.error(`[regime-check] GAGAL kirim alert: ${alertError.message}`);
+    console.error(`[market-check] GAGAL kirim alert: ${alertError.message}`);
     return false;
   }
 }
@@ -480,7 +480,7 @@ async function sendFailureAlert(error) {
 // (node regime-check.mjs). Kalau di-import (untuk tes), tidak jalan.
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
   main().catch(async (error) => {
-    console.error(`[regime-check] GAGAL: ${error.message}`);
+    console.error(`[market-check] GAGAL: ${error.message}`);
     await sendFailureAlert(error);
     process.exit(1);
   });
