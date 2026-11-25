@@ -1,6 +1,6 @@
-# Regime check — HARIAN
+# Market check — HARIAN
 #
-# Snapshot rezim hari ini (sepi / normal / ramai) + rekomendasi hari ini.
+# Snapshot kondisi hari ini (sepi / normal / ramai) + rekomendasi hari ini.
 # Jalan tiap hari 00:00 UTC = 08:00 WIB. Bisa dijalankan manual dari
 # tab Actions (workflow_dispatch).
 #
@@ -13,7 +13,7 @@
 # Kalau Secrets belum diisi, workflow tetap jalan: laporan ditulis ke
 # regime-report.md + regime-state.json dan di-commit, Telegram dilewati.
 
-name: Regime check — daily
+name: Market check — daily
 
 on:
   schedule:
@@ -34,7 +34,7 @@ jobs:
         with:
           node-version: "20"
 
-      - name: Run regime check (daily)
+      - name: Run market check (daily)
         env:
           REGIME_MODE: daily
           REGIME_BOT_TOKEN: ${{ secrets.REGIME_BOT_TOKEN }}
@@ -46,5 +46,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add regime-report.md regime-state.json
-          git diff --cached --quiet || git commit -m "regime daily: $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+          git diff --cached --quiet || git commit -m "market daily: $(date -u +%Y-%m-%dT%H:%M:%SZ)"
           git push

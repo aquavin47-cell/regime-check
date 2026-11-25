@@ -1,11 +1,11 @@
-# Regime check — MINGGUAN
+# Market check — MINGGUAN
 #
 # Rangkuman tren 7 hari terakhir (dari histori run harian) + REKOMENDASI
 # FILTER minggu ini. Jalan tiap Minggu 01:00 UTC = 09:00 WIB. Bisa
 # dijalankan manual dari tab Actions (workflow_dispatch).
 #
 # Rekomendasi mingguan: LONGGARKAN hanya kalau mayoritas hari dalam
-# seminggu terakhir rezim SEPI (>= 4 dari 7 hari). Selain itu PERTAHANKAN.
+# seminggu terakhir SEPI (>= 4 dari 7 hari). Selain itu PERTAHANKAN.
 # Keputusan tetap di tangan kamu.
 #
 # Secrets yang dibutuhkan (repo Settings -> Secrets and variables -> Actions):
@@ -14,7 +14,7 @@
 # Kalau Secrets belum diisi, workflow tetap jalan: laporan ditulis ke
 # regime-report.md + regime-state.json dan di-commit, Telegram dilewati.
 
-name: Regime check — weekly
+name: Market check — weekly
 
 on:
   schedule:
@@ -35,7 +35,7 @@ jobs:
         with:
           node-version: "20"
 
-      - name: Run regime check (weekly)
+      - name: Run market check (weekly)
         env:
           REGIME_MODE: weekly
           REGIME_BOT_TOKEN: ${{ secrets.REGIME_BOT_TOKEN }}
@@ -47,5 +47,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add regime-report.md regime-state.json
-          git diff --cached --quiet || git commit -m "regime weekly: $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+          git diff --cached --quiet || git commit -m "market weekly: $(date -u +%Y-%m-%dT%H:%M:%SZ)"
           git push
