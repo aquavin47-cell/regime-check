@@ -1,0 +1,51 @@
+# Regime check — MINGGUAN
+#
+# Rangkuman tren 7 hari terakhir (dari histori run harian) + REKOMENDASI
+# FILTER minggu ini. Jalan tiap Minggu 01:00 UTC = 09:00 WIB. Bisa
+# dijalankan manual dari tab Actions (workflow_dispatch).
+#
+# Rekomendasi mingguan: LONGGARKAN hanya kalau mayoritas hari dalam
+# seminggu terakhir rezim SEPI (>= 4 dari 7 hari). Selain itu PERTAHANKAN.
+# Keputusan tetap di tangan kamu.
+#
+# Secrets yang dibutuhkan (repo Settings -> Secrets and variables -> Actions):
+#   REGIME_BOT_TOKEN — token bot Telegram (dari @BotFather)
+#   REGIME_CHAT_ID   — chat ID tujuan (lihat README untuk cara dapatnya)
+# Kalau Secrets belum diisi, workflow tetap jalan: laporan ditulis ke
+# regime-report.md + regime-state.json dan di-commit, Telegram dilewati.
+
+name: Regime check — weekly
+
+on:
+  schedule:
+    # Minggu 01:00 UTC = Minggu 09:00 WIB.
+    - cron: "0 1 * * 0"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Run regime check (weekly)
+        env:
+          REGIME_MODE: weekly
+          REGIME_BOT_TOKEN: ${{ secrets.REGIME_BOT_TOKEN }}
+          REGIME_CHAT_ID: ${{ secrets.REGIME_CHAT_ID }}
+        run: node regime-check.mjs
+
+      - name: Commit report + state
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add regime-report.md regime-state.json
+          git diff --cached --quiet || git commit -m "regime weekly: $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+          git push
