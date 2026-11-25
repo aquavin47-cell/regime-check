@@ -1,0 +1,46 @@
+{
+  "history": [
+    {
+      "runAt": "2026-11-25T16:49:07.213Z",
+      "mode": "daily",
+      "strictCount": 5,
+      "looseCount": 11,
+      "volLooseCount": 8,
+      "ratioLooseCount": 5,
+      "regime": "normal",
+      "recommended": {
+        "action": "pertahankan",
+        "minVolume": 5000,
+        "minFeeActiveTvlRatio": 0.3
+      },
+      "topPools": [
+        "HONEY-SOL",
+        "Pompom-SOL",
+        "BASKET-SOL",
+        "JIMMY-SOL",
+        "JIMMY-SOL"
+      ]
+    }
+  ],
+  "lastRun": {
+    "runAt": "2026-11-25T16:49:07.213Z",
+    "mode": "daily",
+    "strictCount": 5,
+    "looseCount": 11,
+    "volLooseCount": 8,
+    "ratioLooseCount": 5,
+    "regime": "normal",
+    "recommended": {
+      "action": "pertahankan",
+      "minVolume": 5000,
+      "minFeeActiveTvlRatio": 0.3
+    },
+    "topPools": [
+      "HONEY-SOL",
+      "Pompom-SOL",
+      "BASKET-SOL",
+      "JIMMY-SOL",
+      "JIMMY-SOL"
+    ]
+  }
+}
