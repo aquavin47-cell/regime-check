@@ -1,0 +1,50 @@
+# Regime check — HARIAN
+#
+# Snapshot rezim hari ini (sepi / normal / ramai) + rekomendasi hari ini.
+# Jalan tiap hari 00:00 UTC = 08:00 WIB. Bisa dijalankan manual dari
+# tab Actions (workflow_dispatch).
+#
+# Rekomendasi harian BUKAN perintah ubah config — keputusan config memakai
+# rekomendasi mingguan (regime-check-weekly.yml).
+#
+# Secrets yang dibutuhkan (repo Settings -> Secrets and variables -> Actions):
+#   REGIME_BOT_TOKEN — token bot Telegram (dari @BotFather)
+#   REGIME_CHAT_ID   — chat ID tujuan (lihat README untuk cara dapatnya)
+# Kalau Secrets belum diisi, workflow tetap jalan: laporan ditulis ke
+# regime-report.md + regime-state.json dan di-commit, Telegram dilewati.
+
+name: Regime check — daily
+
+on:
+  schedule:
+    # Tiap hari 00:00 UTC = 08:00 WIB.
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Run regime check (daily)
+        env:
+          REGIME_MODE: daily
+          REGIME_BOT_TOKEN: ${{ secrets.REGIME_BOT_TOKEN }}
+          REGIME_CHAT_ID: ${{ secrets.REGIME_CHAT_ID }}
+        run: node regime-check.mjs
+
+      - name: Commit report + state
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add regime-report.md regime-state.json
+          git diff --cached --quiet || git commit -m "regime daily: $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+          git push
