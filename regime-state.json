@@ -37,23 +37,46 @@
       "topPools": [
         "PVE-SOL"
       ]
+    },
+    {
+      "runAt": "2026-11-27T01:14:05.784Z",
+      "mode": "daily",
+      "strictCount": 4,
+      "looseCount": 8,
+      "volLooseCount": 5,
+      "ratioLooseCount": 5,
+      "regime": "normal",
+      "recommended": {
+        "action": "pertahankan",
+        "minVolume": 5000,
+        "minFeeActiveTvlRatio": 0.3
+      },
+      "topPools": [
+        "Snowball-SOL",
+        "DEXDATA-SOL",
+        "MASK-USDC",
+        "JIMMY-SOL"
+      ]
     }
   ],
   "lastRun": {
-    "runAt": "2026-11-26T01:08:12.815Z",
+    "runAt": "2026-11-27T01:14:05.784Z",
     "mode": "daily",
-    "strictCount": 1,
-    "looseCount": 7,
-    "volLooseCount": 2,
-    "ratioLooseCount": 4,
-    "regime": "sepi",
+    "strictCount": 4,
+    "looseCount": 8,
+    "volLooseCount": 5,
+    "ratioLooseCount": 5,
+    "regime": "normal",
     "recommended": {
-      "action": "longgarkan",
-      "minVolume": 2000,
-      "minFeeActiveTvlRatio": 0.1
+      "action": "pertahankan",
+      "minVolume": 5000,
+      "minFeeActiveTvlRatio": 0.3
     },
     "topPools": [
-      "PVE-SOL"
+      "Snowball-SOL",
+      "DEXDATA-SOL",
+      "MASK-USDC",
+      "JIMMY-SOL"
     ]
   }
 }
