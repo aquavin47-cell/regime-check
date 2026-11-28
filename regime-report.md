@@ -1,23 +1,22 @@
-# Market DLMM — HARIAN — Jumat, 27 November 2026 pukul 09.14 (WIB)
+# Market DLMM — HARIAN — Sabtu, 28 November 2026 pukul 09.08 (WIB)
 
 ```
-Market DLMM — HARIAN — Jumat, 27 November 2026 pukul 09.14 (WIB)
+Market DLMM — HARIAN — Sabtu, 28 November 2026 pukul 09.08 (WIB)
 Kondisi: NORMAL (timeframe 30m)
-PERHATIAN: Kondisi berubah: sepi -> normal.
 
 Pool lolos filter:
 - Ketat (vol >= 5000, rasio fee >= 0.3): 4
-- Longgar (vol >= 2000, rasio fee >= 0.1): 8
-- Cuma longgar vol (vol >= 2000): 5
-- Cuma longgar rasio (rasio >= 0.1): 5
+- Longgar (vol >= 2000, rasio fee >= 0.1): 5
+- Cuma longgar vol (vol >= 2000): 4
+- Cuma longgar rasio (rasio >= 0.1): 4
 
 Pool teratas yang lolos filter ketat:
-- Snowball-SOL (vol $24.421, rasio fee 1.322)
-- DEXDATA-SOL (vol $9.817, rasio fee 4.172)
-- MASK-USDC (vol $6.928, rasio fee 0.497)
-- JIMMY-SOL (vol $6.550, rasio fee 0.454)
+- BITGOIN-SOL (vol $111.904, rasio fee 17.601)
+- Snowball-SOL (vol $27.764, rasio fee 1.267)
+- STEADY-SOL (vol $16.981, rasio fee 6.624)
+- MoonBoy-SOL (vol $6.319, rasio fee 1.077)
 
-Dibanding kemarin (Kam, 26 Nov): ketat 1 -> 4 (+3), sepi -> normal.
+Dibanding kemarin (Jum, 27 Nov): ketat 4 -> 4 (0), normal -> normal.
 
 Rekomendasi hari ini: Hari ini NORMAL: cukup pilihan pada ambang sekarang. Pertahankan minVolume 5000 + rasio fee 0.3.
 

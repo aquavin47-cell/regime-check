@@ -57,15 +57,35 @@
         "MASK-USDC",
         "JIMMY-SOL"
       ]
+    },
+    {
+      "runAt": "2026-11-28T01:08:11.947Z",
+      "mode": "daily",
+      "strictCount": 4,
+      "looseCount": 5,
+      "volLooseCount": 4,
+      "ratioLooseCount": 4,
+      "regime": "normal",
+      "recommended": {
+        "action": "pertahankan",
+        "minVolume": 5000,
+        "minFeeActiveTvlRatio": 0.3
+      },
+      "topPools": [
+        "BITGOIN-SOL",
+        "Snowball-SOL",
+        "STEADY-SOL",
+        "MoonBoy-SOL"
+      ]
     }
   ],
   "lastRun": {
-    "runAt": "2026-11-27T01:14:05.784Z",
+    "runAt": "2026-11-28T01:08:11.947Z",
     "mode": "daily",
     "strictCount": 4,
-    "looseCount": 8,
-    "volLooseCount": 5,
-    "ratioLooseCount": 5,
+    "looseCount": 5,
+    "volLooseCount": 4,
+    "ratioLooseCount": 4,
     "regime": "normal",
     "recommended": {
       "action": "pertahankan",
@@ -73,10 +93,10 @@
       "minFeeActiveTvlRatio": 0.3
     },
     "topPools": [
+      "BITGOIN-SOL",
       "Snowball-SOL",
-      "DEXDATA-SOL",
-      "MASK-USDC",
-      "JIMMY-SOL"
+      "STEADY-SOL",
+      "MoonBoy-SOL"
     ]
   }
 }
