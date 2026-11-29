@@ -77,26 +77,42 @@
         "STEADY-SOL",
         "MoonBoy-SOL"
       ]
+    },
+    {
+      "runAt": "2026-11-29T01:02:25.297Z",
+      "mode": "daily",
+      "strictCount": 2,
+      "looseCount": 7,
+      "volLooseCount": 2,
+      "ratioLooseCount": 5,
+      "regime": "sepi",
+      "recommended": {
+        "action": "longgarkan",
+        "minVolume": 2000,
+        "minFeeActiveTvlRatio": 0.1
+      },
+      "topPools": [
+        "Fortnite2-SOL",
+        "Fortnite2-SOL"
+      ]
     }
   ],
   "lastRun": {
-    "runAt": "2026-11-28T01:08:11.947Z",
+    "runAt": "2026-11-29T01:02:25.297Z",
     "mode": "daily",
-    "strictCount": 4,
-    "looseCount": 5,
-    "volLooseCount": 4,
-    "ratioLooseCount": 4,
-    "regime": "normal",
+    "strictCount": 2,
+    "looseCount": 7,
+    "volLooseCount": 2,
+    "ratioLooseCount": 5,
+    "regime": "sepi",
     "recommended": {
-      "action": "pertahankan",
-      "minVolume": 5000,
-      "minFeeActiveTvlRatio": 0.3
+      "action": "longgarkan",
+      "minVolume": 2000,
+      "minFeeActiveTvlRatio": 0.1
     },
     "topPools": [
-      "BITGOIN-SOL",
-      "Snowball-SOL",
-      "STEADY-SOL",
-      "MoonBoy-SOL"
+      "Fortnite2-SOL",
+      "Fortnite2-SOL"
     ]
   }
 }
