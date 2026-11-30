@@ -113,24 +113,42 @@
         "FAUCET-SOL",
         "MoonBoy-SOL"
       ]
+    },
+    {
+      "runAt": "2026-11-30T01:09:34.782Z",
+      "mode": "daily",
+      "strictCount": 2,
+      "looseCount": 4,
+      "volLooseCount": 3,
+      "ratioLooseCount": 3,
+      "regime": "sepi",
+      "recommended": {
+        "action": "longgarkan",
+        "minVolume": 2000,
+        "minFeeActiveTvlRatio": 0.1
+      },
+      "topPools": [
+        "Fortnite2-SOL",
+        "Fortnite2-SOL"
+      ]
     }
   ],
   "lastRun": {
-    "runAt": "2026-11-29T02:02:13.024Z",
-    "mode": "weekly",
+    "runAt": "2026-11-30T01:09:34.782Z",
+    "mode": "daily",
     "strictCount": 2,
-    "looseCount": 5,
+    "looseCount": 4,
     "volLooseCount": 3,
     "ratioLooseCount": 3,
     "regime": "sepi",
     "recommended": {
-      "action": "pertahankan",
-      "minVolume": 5000,
-      "minFeeActiveTvlRatio": 0.3
+      "action": "longgarkan",
+      "minVolume": 2000,
+      "minFeeActiveTvlRatio": 0.1
     },
     "topPools": [
-      "FAUCET-SOL",
-      "MoonBoy-SOL"
+      "Fortnite2-SOL",
+      "Fortnite2-SOL"
     ]
   }
 }
