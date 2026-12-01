@@ -131,24 +131,36 @@
         "Fortnite2-SOL",
         "Fortnite2-SOL"
       ]
+    },
+    {
+      "runAt": "2026-12-01T01:35:47.466Z",
+      "mode": "daily",
+      "strictCount": 0,
+      "looseCount": 2,
+      "volLooseCount": 0,
+      "ratioLooseCount": 1,
+      "regime": "sepi",
+      "recommended": {
+        "action": "longgarkan",
+        "minVolume": 2000,
+        "minFeeActiveTvlRatio": 0.1
+      },
+      "topPools": []
     }
   ],
   "lastRun": {
-    "runAt": "2026-11-30T01:09:34.782Z",
+    "runAt": "2026-12-01T01:35:47.466Z",
     "mode": "daily",
-    "strictCount": 2,
-    "looseCount": 4,
-    "volLooseCount": 3,
-    "ratioLooseCount": 3,
+    "strictCount": 0,
+    "looseCount": 2,
+    "volLooseCount": 0,
+    "ratioLooseCount": 1,
     "regime": "sepi",
     "recommended": {
       "action": "longgarkan",
       "minVolume": 2000,
       "minFeeActiveTvlRatio": 0.1
     },
-    "topPools": [
-      "Fortnite2-SOL",
-      "Fortnite2-SOL"
-    ]
+    "topPools": []
   }
 }
