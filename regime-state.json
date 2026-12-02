@@ -146,21 +146,48 @@
         "minFeeActiveTvlRatio": 0.1
       },
       "topPools": []
+    },
+    {
+      "runAt": "2026-12-02T01:56:33.588Z",
+      "mode": "daily",
+      "strictCount": 6,
+      "looseCount": 8,
+      "volLooseCount": 6,
+      "ratioLooseCount": 8,
+      "regime": "normal",
+      "recommended": {
+        "action": "pertahankan",
+        "minVolume": 5000,
+        "minFeeActiveTvlRatio": 0.3
+      },
+      "topPools": [
+        "Warren-SOL",
+        "BUFFETT-SOL",
+        "BUFFETT-SOL",
+        "Warren-USDC",
+        "INFINITE-SOL"
+      ]
     }
   ],
   "lastRun": {
-    "runAt": "2026-12-01T01:35:47.466Z",
+    "runAt": "2026-12-02T01:56:33.588Z",
     "mode": "daily",
-    "strictCount": 0,
-    "looseCount": 2,
-    "volLooseCount": 0,
-    "ratioLooseCount": 1,
-    "regime": "sepi",
+    "strictCount": 6,
+    "looseCount": 8,
+    "volLooseCount": 6,
+    "ratioLooseCount": 8,
+    "regime": "normal",
     "recommended": {
-      "action": "longgarkan",
-      "minVolume": 2000,
-      "minFeeActiveTvlRatio": 0.1
+      "action": "pertahankan",
+      "minVolume": 5000,
+      "minFeeActiveTvlRatio": 0.3
     },
-    "topPools": []
+    "topPools": [
+      "Warren-SOL",
+      "BUFFETT-SOL",
+      "BUFFETT-SOL",
+      "Warren-USDC",
+      "INFINITE-SOL"
+    ]
   }
 }
