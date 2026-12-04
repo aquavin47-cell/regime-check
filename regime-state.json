@@ -184,15 +184,33 @@
       "topPools": [
         "Warren-SOL"
       ]
+    },
+    {
+      "runAt": "2026-12-04T02:12:20.224Z",
+      "mode": "daily",
+      "strictCount": 2,
+      "looseCount": 5,
+      "volLooseCount": 3,
+      "ratioLooseCount": 3,
+      "regime": "sepi",
+      "recommended": {
+        "action": "longgarkan",
+        "minVolume": 2000,
+        "minFeeActiveTvlRatio": 0.1
+      },
+      "topPools": [
+        "QI-SOL",
+        "Jordglob-SOL"
+      ]
     }
   ],
   "lastRun": {
-    "runAt": "2026-12-03T02:14:24.826Z",
+    "runAt": "2026-12-04T02:12:20.224Z",
     "mode": "daily",
-    "strictCount": 1,
+    "strictCount": 2,
     "looseCount": 5,
-    "volLooseCount": 2,
-    "ratioLooseCount": 1,
+    "volLooseCount": 3,
+    "ratioLooseCount": 3,
     "regime": "sepi",
     "recommended": {
       "action": "longgarkan",
@@ -200,7 +218,8 @@
       "minFeeActiveTvlRatio": 0.1
     },
     "topPools": [
-      "Warren-SOL"
+      "QI-SOL",
+      "Jordglob-SOL"
     ]
   }
 }

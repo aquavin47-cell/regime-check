@@ -1,20 +1,20 @@
-# Market DLMM — HARIAN — Kamis, 3 Desember 2026 pukul 10.14 (WIB)
+# Market DLMM — HARIAN — Jumat, 4 Desember 2026 pukul 10.12 (WIB)
 
 ```
-Market DLMM — HARIAN — Kamis, 3 Desember 2026 pukul 10.14 (WIB)
+Market DLMM — HARIAN — Jumat, 4 Desember 2026 pukul 10.12 (WIB)
 Kondisi: SEPI (timeframe 30m)
-PERHATIAN: Kondisi berubah: normal -> sepi.
 
 Pool lolos filter:
-- Ketat (vol >= 5000, rasio fee >= 0.3): 1
+- Ketat (vol >= 5000, rasio fee >= 0.3): 2
 - Longgar (vol >= 2000, rasio fee >= 0.1): 5
-- Cuma longgar vol (vol >= 2000): 2
-- Cuma longgar rasio (rasio >= 0.1): 1
+- Cuma longgar vol (vol >= 2000): 3
+- Cuma longgar rasio (rasio >= 0.1): 3
 
 Pool teratas yang lolos filter ketat:
-- Warren-SOL (vol $5.465, rasio fee 0.322)
+- QI-SOL (vol $13.956, rasio fee 0.390)
+- Jordglob-SOL (vol $9.592, rasio fee 2.770)
 
-Dibanding kemarin (Rab, 2 Des): ketat 6 -> 1 (-5), normal -> sepi.
+Dibanding kemarin (Kam, 3 Des): ketat 1 -> 2 (+1), sepi -> sepi.
 
 Rekomendasi hari ini: Hari ini SEPI: cuma sedikit pool yang lolos filter ketat. Kalau mau dilonggarkan, levelnya minVolume 2000 + rasio fee 0.1 (di level itu 5 pool lolos). Tapi JANGAN ubah config tiap hari — pakai rekomendasi mingguan untuk keputusan. Jangan longgarkan gerbang keamanan (wash/rugpull/top-10/bot-holder).
 
