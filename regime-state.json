@@ -202,24 +202,44 @@
         "QI-SOL",
         "Jordglob-SOL"
       ]
+    },
+    {
+      "runAt": "2026-12-05T01:19:25.894Z",
+      "mode": "daily",
+      "strictCount": 3,
+      "looseCount": 8,
+      "volLooseCount": 5,
+      "ratioLooseCount": 4,
+      "regime": "normal",
+      "recommended": {
+        "action": "pertahankan",
+        "minVolume": 5000,
+        "minFeeActiveTvlRatio": 0.3
+      },
+      "topPools": [
+        "P=NIS-SOL",
+        "Jesus-SOL",
+        "WLFI-SOL"
+      ]
     }
   ],
   "lastRun": {
-    "runAt": "2026-12-04T02:12:20.224Z",
+    "runAt": "2026-12-05T01:19:25.894Z",
     "mode": "daily",
-    "strictCount": 2,
-    "looseCount": 5,
-    "volLooseCount": 3,
-    "ratioLooseCount": 3,
-    "regime": "sepi",
+    "strictCount": 3,
+    "looseCount": 8,
+    "volLooseCount": 5,
+    "ratioLooseCount": 4,
+    "regime": "normal",
     "recommended": {
-      "action": "longgarkan",
-      "minVolume": 2000,
-      "minFeeActiveTvlRatio": 0.1
+      "action": "pertahankan",
+      "minVolume": 5000,
+      "minFeeActiveTvlRatio": 0.3
     },
     "topPools": [
-      "QI-SOL",
-      "Jordglob-SOL"
+      "P=NIS-SOL",
+      "Jesus-SOL",
+      "WLFI-SOL"
     ]
   }
 }

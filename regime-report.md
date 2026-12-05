@@ -1,22 +1,24 @@
-# Market DLMM — HARIAN — Jumat, 4 Desember 2026 pukul 10.12 (WIB)
+# Market DLMM — HARIAN — Sabtu, 5 Desember 2026 pukul 09.19 (WIB)
 
 ```
-Market DLMM — HARIAN — Jumat, 4 Desember 2026 pukul 10.12 (WIB)
-Kondisi: SEPI (timeframe 30m)
+Market DLMM — HARIAN — Sabtu, 5 Desember 2026 pukul 09.19 (WIB)
+Kondisi: NORMAL (timeframe 30m)
+PERHATIAN: Kondisi berubah: sepi -> normal.
 
 Pool lolos filter:
-- Ketat (vol >= 5000, rasio fee >= 0.3): 2
-- Longgar (vol >= 2000, rasio fee >= 0.1): 5
-- Cuma longgar vol (vol >= 2000): 3
-- Cuma longgar rasio (rasio >= 0.1): 3
+- Ketat (vol >= 5000, rasio fee >= 0.3): 3
+- Longgar (vol >= 2000, rasio fee >= 0.1): 8
+- Cuma longgar vol (vol >= 2000): 5
+- Cuma longgar rasio (rasio >= 0.1): 4
 
 Pool teratas yang lolos filter ketat:
-- QI-SOL (vol $13.956, rasio fee 0.390)
-- Jordglob-SOL (vol $9.592, rasio fee 2.770)
+- P=NIS-SOL (vol $215.919, rasio fee 20.652)
+- Jesus-SOL (vol $18.779, rasio fee 2.467)
+- WLFI-SOL (vol $5.123, rasio fee 0.448)
 
-Dibanding kemarin (Kam, 3 Des): ketat 1 -> 2 (+1), sepi -> sepi.
+Dibanding kemarin (Jum, 4 Des): ketat 2 -> 3 (+1), sepi -> normal.
 
-Rekomendasi hari ini: Hari ini SEPI: cuma sedikit pool yang lolos filter ketat. Kalau mau dilonggarkan, levelnya minVolume 2000 + rasio fee 0.1 (di level itu 5 pool lolos). Tapi JANGAN ubah config tiap hari — pakai rekomendasi mingguan untuk keputusan. Jangan longgarkan gerbang keamanan (wash/rugpull/top-10/bot-holder).
+Rekomendasi hari ini: Hari ini NORMAL: cukup pilihan pada ambang sekarang. Pertahankan minVolume 5000 + rasio fee 0.3.
 
 Catatan: ini indikator kondisi, bukan sinyal profit. Hitungan di atas adalah level discovery (sebelum screening mendalam bot: GMGN, narasi, smart wallet, dan gerbang kandidat tunggal).
 ```
