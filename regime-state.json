@@ -238,22 +238,43 @@
       "topPools": [
         "P=NIS-SOL"
       ]
+    },
+    {
+      "runAt": "2026-12-06T02:05:34.326Z",
+      "mode": "weekly",
+      "strictCount": 3,
+      "looseCount": 5,
+      "volLooseCount": 4,
+      "ratioLooseCount": 4,
+      "regime": "normal",
+      "recommended": {
+        "action": "longgarkan",
+        "minVolume": 2000,
+        "minFeeActiveTvlRatio": 0.1
+      },
+      "topPools": [
+        "STRK-SOL",
+        "STRK-USDC",
+        "P=NIS-SOL"
+      ]
     }
   ],
   "lastRun": {
-    "runAt": "2026-12-06T01:03:13.564Z",
-    "mode": "daily",
-    "strictCount": 1,
-    "looseCount": 3,
-    "volLooseCount": 1,
-    "ratioLooseCount": 3,
-    "regime": "sepi",
+    "runAt": "2026-12-06T02:05:34.326Z",
+    "mode": "weekly",
+    "strictCount": 3,
+    "looseCount": 5,
+    "volLooseCount": 4,
+    "ratioLooseCount": 4,
+    "regime": "normal",
     "recommended": {
       "action": "longgarkan",
       "minVolume": 2000,
       "minFeeActiveTvlRatio": 0.1
     },
     "topPools": [
+      "STRK-SOL",
+      "STRK-USDC",
       "P=NIS-SOL"
     ]
   }
