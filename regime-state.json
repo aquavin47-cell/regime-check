@@ -221,25 +221,40 @@
         "Jesus-SOL",
         "WLFI-SOL"
       ]
+    },
+    {
+      "runAt": "2026-12-06T01:03:13.564Z",
+      "mode": "daily",
+      "strictCount": 1,
+      "looseCount": 3,
+      "volLooseCount": 1,
+      "ratioLooseCount": 3,
+      "regime": "sepi",
+      "recommended": {
+        "action": "longgarkan",
+        "minVolume": 2000,
+        "minFeeActiveTvlRatio": 0.1
+      },
+      "topPools": [
+        "P=NIS-SOL"
+      ]
     }
   ],
   "lastRun": {
-    "runAt": "2026-12-05T01:19:25.894Z",
+    "runAt": "2026-12-06T01:03:13.564Z",
     "mode": "daily",
-    "strictCount": 3,
-    "looseCount": 8,
-    "volLooseCount": 5,
-    "ratioLooseCount": 4,
-    "regime": "normal",
+    "strictCount": 1,
+    "looseCount": 3,
+    "volLooseCount": 1,
+    "ratioLooseCount": 3,
+    "regime": "sepi",
     "recommended": {
-      "action": "pertahankan",
-      "minVolume": 5000,
-      "minFeeActiveTvlRatio": 0.3
+      "action": "longgarkan",
+      "minVolume": 2000,
+      "minFeeActiveTvlRatio": 0.1
     },
     "topPools": [
-      "P=NIS-SOL",
-      "Jesus-SOL",
-      "WLFI-SOL"
+      "P=NIS-SOL"
     ]
   }
 }
