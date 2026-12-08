@@ -274,23 +274,36 @@
       "topPools": [
         "Blip-SOL"
       ]
+    },
+    {
+      "runAt": "2026-12-08T01:08:05.396Z",
+      "mode": "daily",
+      "strictCount": 0,
+      "looseCount": 3,
+      "volLooseCount": 2,
+      "ratioLooseCount": 1,
+      "regime": "sepi",
+      "recommended": {
+        "action": "longgarkan",
+        "minVolume": 2000,
+        "minFeeActiveTvlRatio": 0.1
+      },
+      "topPools": []
     }
   ],
   "lastRun": {
-    "runAt": "2026-12-07T01:06:03.916Z",
+    "runAt": "2026-12-08T01:08:05.396Z",
     "mode": "daily",
-    "strictCount": 1,
+    "strictCount": 0,
     "looseCount": 3,
-    "volLooseCount": 1,
-    "ratioLooseCount": 3,
+    "volLooseCount": 2,
+    "ratioLooseCount": 1,
     "regime": "sepi",
     "recommended": {
       "action": "longgarkan",
       "minVolume": 2000,
       "minFeeActiveTvlRatio": 0.1
     },
-    "topPools": [
-      "Blip-SOL"
-    ]
+    "topPools": []
   }
 }
