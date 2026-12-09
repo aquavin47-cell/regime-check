@@ -289,21 +289,42 @@
         "minFeeActiveTvlRatio": 0.1
       },
       "topPools": []
+    },
+    {
+      "runAt": "2026-12-09T01:17:00.510Z",
+      "mode": "daily",
+      "strictCount": 2,
+      "looseCount": 3,
+      "volLooseCount": 2,
+      "ratioLooseCount": 2,
+      "regime": "sepi",
+      "recommended": {
+        "action": "longgarkan",
+        "minVolume": 2000,
+        "minFeeActiveTvlRatio": 0.1
+      },
+      "topPools": [
+        "LAURA-SOL",
+        "RUMORS-SOL"
+      ]
     }
   ],
   "lastRun": {
-    "runAt": "2026-12-08T01:08:05.396Z",
+    "runAt": "2026-12-09T01:17:00.510Z",
     "mode": "daily",
-    "strictCount": 0,
+    "strictCount": 2,
     "looseCount": 3,
     "volLooseCount": 2,
-    "ratioLooseCount": 1,
+    "ratioLooseCount": 2,
     "regime": "sepi",
     "recommended": {
       "action": "longgarkan",
       "minVolume": 2000,
       "minFeeActiveTvlRatio": 0.1
     },
-    "topPools": []
+    "topPools": [
+      "LAURA-SOL",
+      "RUMORS-SOL"
+    ]
   }
 }
