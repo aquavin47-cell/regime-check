@@ -307,15 +307,33 @@
         "LAURA-SOL",
         "RUMORS-SOL"
       ]
+    },
+    {
+      "runAt": "2026-12-10T01:34:15.370Z",
+      "mode": "daily",
+      "strictCount": 2,
+      "looseCount": 4,
+      "volLooseCount": 2,
+      "ratioLooseCount": 4,
+      "regime": "sepi",
+      "recommended": {
+        "action": "longgarkan",
+        "minVolume": 2000,
+        "minFeeActiveTvlRatio": 0.1
+      },
+      "topPools": [
+        "QEPE-SOL",
+        "TWO-SOL"
+      ]
     }
   ],
   "lastRun": {
-    "runAt": "2026-12-09T01:17:00.510Z",
+    "runAt": "2026-12-10T01:34:15.370Z",
     "mode": "daily",
     "strictCount": 2,
-    "looseCount": 3,
+    "looseCount": 4,
     "volLooseCount": 2,
-    "ratioLooseCount": 2,
+    "ratioLooseCount": 4,
     "regime": "sepi",
     "recommended": {
       "action": "longgarkan",
@@ -323,8 +341,8 @@
       "minFeeActiveTvlRatio": 0.1
     },
     "topPools": [
-      "LAURA-SOL",
-      "RUMORS-SOL"
+      "QEPE-SOL",
+      "TWO-SOL"
     ]
   }
 }
