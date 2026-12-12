@@ -343,14 +343,31 @@
         "MOONCAT-SOL",
         "QEPE-SOL"
       ]
+    },
+    {
+      "runAt": "2026-12-12T01:28:45.833Z",
+      "mode": "daily",
+      "strictCount": 1,
+      "looseCount": 4,
+      "volLooseCount": 2,
+      "ratioLooseCount": 2,
+      "regime": "sepi",
+      "recommended": {
+        "action": "longgarkan",
+        "minVolume": 2000,
+        "minFeeActiveTvlRatio": 0.1
+      },
+      "topPools": [
+        "TA-SOL"
+      ]
     }
   ],
   "lastRun": {
-    "runAt": "2026-12-11T01:31:17.575Z",
+    "runAt": "2026-12-12T01:28:45.833Z",
     "mode": "daily",
-    "strictCount": 2,
-    "looseCount": 3,
-    "volLooseCount": 3,
+    "strictCount": 1,
+    "looseCount": 4,
+    "volLooseCount": 2,
     "ratioLooseCount": 2,
     "regime": "sepi",
     "recommended": {
@@ -359,8 +376,7 @@
       "minFeeActiveTvlRatio": 0.1
     },
     "topPools": [
-      "MOONCAT-SOL",
-      "QEPE-SOL"
+      "TA-SOL"
     ]
   }
 }
