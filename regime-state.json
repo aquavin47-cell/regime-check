@@ -360,15 +360,32 @@
       "topPools": [
         "TA-SOL"
       ]
+    },
+    {
+      "runAt": "2026-12-13T01:38:39.222Z",
+      "mode": "daily",
+      "strictCount": 1,
+      "looseCount": 3,
+      "volLooseCount": 1,
+      "ratioLooseCount": 1,
+      "regime": "sepi",
+      "recommended": {
+        "action": "longgarkan",
+        "minVolume": 2000,
+        "minFeeActiveTvlRatio": 0.1
+      },
+      "topPools": [
+        "TWO-SOL"
+      ]
     }
   ],
   "lastRun": {
-    "runAt": "2026-12-12T01:28:45.833Z",
+    "runAt": "2026-12-13T01:38:39.222Z",
     "mode": "daily",
     "strictCount": 1,
-    "looseCount": 4,
-    "volLooseCount": 2,
-    "ratioLooseCount": 2,
+    "looseCount": 3,
+    "volLooseCount": 1,
+    "ratioLooseCount": 1,
     "regime": "sepi",
     "recommended": {
       "action": "longgarkan",
@@ -376,7 +393,7 @@
       "minFeeActiveTvlRatio": 0.1
     },
     "topPools": [
-      "TA-SOL"
+      "TWO-SOL"
     ]
   }
 }
