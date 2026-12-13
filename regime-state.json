@@ -377,23 +377,36 @@
       "topPools": [
         "TWO-SOL"
       ]
+    },
+    {
+      "runAt": "2026-12-13T02:36:18.997Z",
+      "mode": "weekly",
+      "strictCount": 0,
+      "looseCount": 1,
+      "volLooseCount": 1,
+      "ratioLooseCount": 0,
+      "regime": "sepi",
+      "recommended": {
+        "action": "longgarkan",
+        "minVolume": 2000,
+        "minFeeActiveTvlRatio": 0.1
+      },
+      "topPools": []
     }
   ],
   "lastRun": {
-    "runAt": "2026-12-13T01:38:39.222Z",
-    "mode": "daily",
-    "strictCount": 1,
-    "looseCount": 3,
+    "runAt": "2026-12-13T02:36:18.997Z",
+    "mode": "weekly",
+    "strictCount": 0,
+    "looseCount": 1,
     "volLooseCount": 1,
-    "ratioLooseCount": 1,
+    "ratioLooseCount": 0,
     "regime": "sepi",
     "recommended": {
       "action": "longgarkan",
       "minVolume": 2000,
       "minFeeActiveTvlRatio": 0.1
     },
-    "topPools": [
-      "TWO-SOL"
-    ]
+    "topPools": []
   }
 }

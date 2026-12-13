@@ -1,21 +1,27 @@
-# Market DLMM — HARIAN — Minggu, 13 Desember 2026 pukul 09.38 (WIB)
+# Market DLMM — MINGGUAN — Minggu, 13 Desember 2026 pukul 10.36 (WIB)
 
 ```
-Market DLMM — HARIAN — Minggu, 13 Desember 2026 pukul 09.38 (WIB)
-Kondisi: SEPI (timeframe 30m)
+Market DLMM — MINGGUAN — Minggu, 13 Desember 2026 pukul 10.36 (WIB)
+Hari ini: SEPI (timeframe 30m)
 
-Pool lolos filter:
-- Ketat (vol >= 5000, rasio fee >= 0.3): 1
-- Longgar (vol >= 2000, rasio fee >= 0.1): 3
+Tren 7 hari terakhir (7 hari tercatat):
+- Hari sepi: 7 | normal: 0 | ramai: 0
+- Pool ketat per hari: min 0, median 1, rata-rata 1.3, max 2
+  - Sen, 7 Des: ketat 1 (sepi)
+  - Sel, 8 Des: ketat 0 (sepi)
+  - Rab, 9 Des: ketat 2 (sepi)
+  - Kam, 10 Des: ketat 2 (sepi)
+  - Jum, 11 Des: ketat 2 (sepi)
+  - Sab, 12 Des: ketat 1 (sepi)
+  - Min, 13 Des: ketat 1 (sepi)
+
+Hari ini:
+- Ketat (vol >= 5000, rasio fee >= 0.3): 0
+- Longgar (vol >= 2000, rasio fee >= 0.1): 1
 - Cuma longgar vol (vol >= 2000): 1
-- Cuma longgar rasio (rasio >= 0.1): 1
+- Cuma longgar rasio (rasio >= 0.1): 0
 
-Pool teratas yang lolos filter ketat:
-- TWO-SOL (vol $13.986, rasio fee 0.387)
-
-Dibanding kemarin (Sab, 12 Des): ketat 1 -> 1 (0), sepi -> sepi.
-
-Rekomendasi hari ini: Hari ini SEPI: cuma sedikit pool yang lolos filter ketat. Kalau mau dilonggarkan, levelnya minVolume 2000 + rasio fee 0.1 (di level itu 3 pool lolos). Tapi JANGAN ubah config tiap hari — pakai rekomendasi mingguan untuk keputusan. Jangan longgarkan gerbang keamanan (wash/rugpull/top-10/bot-holder).
+REKOMENDASI FILTER MINGGU INI: LONGGARKAN ke minVolume 2000 + rasio fee 0.1. Alasan: 7 dari 7 hari terakhir SEPI (median ketat 1 pool). Di level longgar, 1 pool lolos hari ini. Keputusan tetap di tangan kamu — jangan longgarkan gerbang keamanan (wash/rugpull/top-10/bot-holder).
 
 Catatan: ini indikator kondisi, bukan sinyal profit. Hitungan di atas adalah level discovery (sebelum screening mendalam bot: GMGN, narasi, smart wallet, dan gerbang kandidat tunggal).
 ```
