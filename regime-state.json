@@ -392,21 +392,40 @@
         "minFeeActiveTvlRatio": 0.1
       },
       "topPools": []
+    },
+    {
+      "runAt": "2026-12-14T01:32:42.319Z",
+      "mode": "daily",
+      "strictCount": 1,
+      "looseCount": 5,
+      "volLooseCount": 2,
+      "ratioLooseCount": 2,
+      "regime": "sepi",
+      "recommended": {
+        "action": "longgarkan",
+        "minVolume": 2000,
+        "minFeeActiveTvlRatio": 0.1
+      },
+      "topPools": [
+        "BROK-SOL"
+      ]
     }
   ],
   "lastRun": {
-    "runAt": "2026-12-13T02:36:18.997Z",
-    "mode": "weekly",
-    "strictCount": 0,
-    "looseCount": 1,
-    "volLooseCount": 1,
-    "ratioLooseCount": 0,
+    "runAt": "2026-12-14T01:32:42.319Z",
+    "mode": "daily",
+    "strictCount": 1,
+    "looseCount": 5,
+    "volLooseCount": 2,
+    "ratioLooseCount": 2,
     "regime": "sepi",
     "recommended": {
       "action": "longgarkan",
       "minVolume": 2000,
       "minFeeActiveTvlRatio": 0.1
     },
-    "topPools": []
+    "topPools": [
+      "BROK-SOL"
+    ]
   }
 }
