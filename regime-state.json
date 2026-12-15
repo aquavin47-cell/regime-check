@@ -409,15 +409,32 @@
       "topPools": [
         "BROK-SOL"
       ]
+    },
+    {
+      "runAt": "2026-12-15T01:32:17.960Z",
+      "mode": "daily",
+      "strictCount": 1,
+      "looseCount": 5,
+      "volLooseCount": 1,
+      "ratioLooseCount": 3,
+      "regime": "sepi",
+      "recommended": {
+        "action": "longgarkan",
+        "minVolume": 2000,
+        "minFeeActiveTvlRatio": 0.1
+      },
+      "topPools": [
+        "BROK-SOL"
+      ]
     }
   ],
   "lastRun": {
-    "runAt": "2026-12-14T01:32:42.319Z",
+    "runAt": "2026-12-15T01:32:17.960Z",
     "mode": "daily",
     "strictCount": 1,
     "looseCount": 5,
-    "volLooseCount": 2,
-    "ratioLooseCount": 2,
+    "volLooseCount": 1,
+    "ratioLooseCount": 3,
     "regime": "sepi",
     "recommended": {
       "action": "longgarkan",
