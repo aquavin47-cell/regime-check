@@ -511,25 +511,42 @@
         "BROK-SOL",
         "QUOTA-SOL"
       ]
+    },
+    {
+      "runAt": "2026-12-20T01:39:03.117Z",
+      "mode": "weekly",
+      "strictCount": 2,
+      "looseCount": 7,
+      "volLooseCount": 3,
+      "ratioLooseCount": 3,
+      "regime": "sepi",
+      "recommended": {
+        "action": "longgarkan",
+        "minVolume": 2000,
+        "minFeeActiveTvlRatio": 0.1
+      },
+      "topPools": [
+        "ETCHY-SOL",
+        "INSTAR-SOL"
+      ]
     }
   ],
   "lastRun": {
-    "runAt": "2026-12-20T00:46:51.057Z",
-    "mode": "daily",
-    "strictCount": 3,
+    "runAt": "2026-12-20T01:39:03.117Z",
+    "mode": "weekly",
+    "strictCount": 2,
     "looseCount": 7,
-    "volLooseCount": 5,
-    "ratioLooseCount": 5,
-    "regime": "normal",
+    "volLooseCount": 3,
+    "ratioLooseCount": 3,
+    "regime": "sepi",
     "recommended": {
-      "action": "pertahankan",
-      "minVolume": 5000,
-      "minFeeActiveTvlRatio": 0.3
+      "action": "longgarkan",
+      "minVolume": 2000,
+      "minFeeActiveTvlRatio": 0.1
     },
     "topPools": [
-      "INSTAR-SOL",
-      "BROK-SOL",
-      "QUOTA-SOL"
+      "ETCHY-SOL",
+      "INSTAR-SOL"
     ]
   }
 }

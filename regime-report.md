@@ -1,24 +1,31 @@
-# Market DLMM — HARIAN — Minggu, 20 Desember 2026 pukul 08.46 (WIB)
+# Market DLMM — MINGGUAN — Minggu, 20 Desember 2026 pukul 09.39 (WIB)
 
 ```
-Market DLMM — HARIAN — Minggu, 20 Desember 2026 pukul 08.46 (WIB)
-Kondisi: NORMAL (timeframe 30m)
-PERHATIAN: Kondisi berubah: sepi -> normal.
+Market DLMM — MINGGUAN — Minggu, 20 Desember 2026 pukul 09.39 (WIB)
+Hari ini: SEPI (timeframe 30m)
 
-Pool lolos filter:
-- Ketat (vol >= 5000, rasio fee >= 0.3): 3
+Tren 7 hari terakhir (7 hari tercatat):
+- Hari sepi: 6 | normal: 1 | ramai: 0
+- Pool ketat per hari: min 0, median 1, rata-rata 1.1, max 3
+  - Sen, 14 Des: ketat 1 (sepi)
+  - Sel, 15 Des: ketat 1 (sepi)
+  - Rab, 16 Des: ketat 1 (sepi)
+  - Kam, 17 Des: ketat 1 (sepi)
+  - Jum, 18 Des: ketat 1 (sepi)
+  - Sab, 19 Des: ketat 0 (sepi)
+  - Min, 20 Des: ketat 3 (normal)
+
+Hari ini:
+- Ketat (vol >= 5000, rasio fee >= 0.3): 2
 - Longgar (vol >= 2000, rasio fee >= 0.1): 7
-- Cuma longgar vol (vol >= 2000): 5
-- Cuma longgar rasio (rasio >= 0.1): 5
+- Cuma longgar vol (vol >= 2000): 3
+- Cuma longgar rasio (rasio >= 0.1): 3
 
 Pool teratas yang lolos filter ketat:
-- INSTAR-SOL (vol $18.396, rasio fee 1.511)
-- BROK-SOL (vol $7.441, rasio fee 0.450)
-- QUOTA-SOL (vol $6.384, rasio fee 1.886)
+- ETCHY-SOL (vol $30.537, rasio fee 0.727)
+- INSTAR-SOL (vol $10.790, rasio fee 0.996)
 
-Dibanding kemarin (Sab, 19 Des): ketat 0 -> 3 (+3), sepi -> normal.
-
-Rekomendasi hari ini: Hari ini NORMAL: cukup pilihan pada ambang sekarang. Pertahankan minVolume 5000 + rasio fee 0.3.
+REKOMENDASI FILTER MINGGU INI: LONGGARKAN ke minVolume 2000 + rasio fee 0.1. Alasan: 6 dari 7 hari terakhir SEPI (median ketat 1 pool). Di level longgar, 7 pool lolos hari ini. Keputusan tetap di tangan kamu — jangan longgarkan gerbang keamanan (wash/rugpull/top-10/bot-holder).
 
 Catatan: ini indikator kondisi, bukan sinyal profit. Hitungan di atas adalah level discovery (sebelum screening mendalam bot: GMGN, narasi, smart wallet, dan gerbang kandidat tunggal).
 ```
