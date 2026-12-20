@@ -492,21 +492,44 @@
         "minFeeActiveTvlRatio": 0.1
       },
       "topPools": []
+    },
+    {
+      "runAt": "2026-12-20T00:46:51.057Z",
+      "mode": "daily",
+      "strictCount": 3,
+      "looseCount": 7,
+      "volLooseCount": 5,
+      "ratioLooseCount": 5,
+      "regime": "normal",
+      "recommended": {
+        "action": "pertahankan",
+        "minVolume": 5000,
+        "minFeeActiveTvlRatio": 0.3
+      },
+      "topPools": [
+        "INSTAR-SOL",
+        "BROK-SOL",
+        "QUOTA-SOL"
+      ]
     }
   ],
   "lastRun": {
-    "runAt": "2026-12-19T00:51:27.121Z",
+    "runAt": "2026-12-20T00:46:51.057Z",
     "mode": "daily",
-    "strictCount": 0,
-    "looseCount": 3,
-    "volLooseCount": 2,
-    "ratioLooseCount": 1,
-    "regime": "sepi",
+    "strictCount": 3,
+    "looseCount": 7,
+    "volLooseCount": 5,
+    "ratioLooseCount": 5,
+    "regime": "normal",
     "recommended": {
-      "action": "longgarkan",
-      "minVolume": 2000,
-      "minFeeActiveTvlRatio": 0.1
+      "action": "pertahankan",
+      "minVolume": 5000,
+      "minFeeActiveTvlRatio": 0.3
     },
-    "topPools": []
+    "topPools": [
+      "INSTAR-SOL",
+      "BROK-SOL",
+      "QUOTA-SOL"
+    ]
   }
 }
