@@ -1,26 +1,6 @@
 {
   "history": [
     {
-      "runAt": "2026-11-28T01:08:11.947Z",
-      "mode": "daily",
-      "strictCount": 4,
-      "looseCount": 5,
-      "volLooseCount": 4,
-      "ratioLooseCount": 4,
-      "regime": "normal",
-      "recommended": {
-        "action": "pertahankan",
-        "minVolume": 5000,
-        "minFeeActiveTvlRatio": 0.3
-      },
-      "topPools": [
-        "BITGOIN-SOL",
-        "Snowball-SOL",
-        "STEADY-SOL",
-        "MoonBoy-SOL"
-      ]
-    },
-    {
       "runAt": "2026-11-29T01:02:25.297Z",
       "mode": "daily",
       "strictCount": 2,
@@ -525,15 +505,33 @@
         "SOLG-SOL",
         "SAPLING-SOL"
       ]
+    },
+    {
+      "runAt": "2026-12-24T05:49:48.388Z",
+      "mode": "daily",
+      "strictCount": 2,
+      "looseCount": 6,
+      "volLooseCount": 3,
+      "ratioLooseCount": 4,
+      "regime": "sepi",
+      "recommended": {
+        "action": "longgarkan",
+        "minVolume": 2000,
+        "minFeeActiveTvlRatio": 0.1
+      },
+      "topPools": [
+        "GPRO-USDC",
+        "LEAR-SOL"
+      ]
     }
   ],
   "lastRun": {
-    "runAt": "2026-12-23T05:46:18.654Z",
+    "runAt": "2026-12-24T05:49:48.388Z",
     "mode": "daily",
     "strictCount": 2,
-    "looseCount": 5,
+    "looseCount": 6,
     "volLooseCount": 3,
-    "ratioLooseCount": 2,
+    "ratioLooseCount": 4,
     "regime": "sepi",
     "recommended": {
       "action": "longgarkan",
@@ -541,8 +539,8 @@
       "minFeeActiveTvlRatio": 0.1
     },
     "topPools": [
-      "SOLG-SOL",
-      "SAPLING-SOL"
+      "GPRO-USDC",
+      "LEAR-SOL"
     ]
   }
 }
