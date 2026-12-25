@@ -1,24 +1,6 @@
 {
   "history": [
     {
-      "runAt": "2026-11-29T01:02:25.297Z",
-      "mode": "daily",
-      "strictCount": 2,
-      "looseCount": 7,
-      "volLooseCount": 2,
-      "ratioLooseCount": 5,
-      "regime": "sepi",
-      "recommended": {
-        "action": "longgarkan",
-        "minVolume": 2000,
-        "minFeeActiveTvlRatio": 0.1
-      },
-      "topPools": [
-        "Fortnite2-SOL",
-        "Fortnite2-SOL"
-      ]
-    },
-    {
       "runAt": "2026-11-29T02:02:13.024Z",
       "mode": "weekly",
       "strictCount": 2,
@@ -523,15 +505,32 @@
         "GPRO-USDC",
         "LEAR-SOL"
       ]
+    },
+    {
+      "runAt": "2026-12-25T05:40:03.901Z",
+      "mode": "daily",
+      "strictCount": 1,
+      "looseCount": 3,
+      "volLooseCount": 1,
+      "ratioLooseCount": 2,
+      "regime": "sepi",
+      "recommended": {
+        "action": "longgarkan",
+        "minVolume": 2000,
+        "minFeeActiveTvlRatio": 0.1
+      },
+      "topPools": [
+        "2099-SOL"
+      ]
     }
   ],
   "lastRun": {
-    "runAt": "2026-12-24T05:49:48.388Z",
+    "runAt": "2026-12-25T05:40:03.901Z",
     "mode": "daily",
-    "strictCount": 2,
-    "looseCount": 6,
-    "volLooseCount": 3,
-    "ratioLooseCount": 4,
+    "strictCount": 1,
+    "looseCount": 3,
+    "volLooseCount": 1,
+    "ratioLooseCount": 2,
     "regime": "sepi",
     "recommended": {
       "action": "longgarkan",
@@ -539,8 +538,7 @@
       "minFeeActiveTvlRatio": 0.1
     },
     "topPools": [
-      "GPRO-USDC",
-      "LEAR-SOL"
+      "2099-SOL"
     ]
   }
 }
