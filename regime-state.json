@@ -1,21 +1,6 @@
 {
   "history": [
     {
-      "runAt": "2026-12-01T01:35:47.466Z",
-      "mode": "daily",
-      "strictCount": 0,
-      "looseCount": 2,
-      "volLooseCount": 0,
-      "ratioLooseCount": 1,
-      "regime": "sepi",
-      "recommended": {
-        "action": "longgarkan",
-        "minVolume": 2000,
-        "minFeeActiveTvlRatio": 0.1
-      },
-      "topPools": []
-    },
-    {
       "runAt": "2026-12-02T01:56:33.588Z",
       "mode": "daily",
       "strictCount": 6,
@@ -521,14 +506,31 @@
       "topPools": [
         "TAPP-SOL"
       ]
+    },
+    {
+      "runAt": "2026-12-27T05:26:33.436Z",
+      "mode": "daily",
+      "strictCount": 1,
+      "looseCount": 2,
+      "volLooseCount": 1,
+      "ratioLooseCount": 1,
+      "regime": "sepi",
+      "recommended": {
+        "action": "longgarkan",
+        "minVolume": 2000,
+        "minFeeActiveTvlRatio": 0.1
+      },
+      "topPools": [
+        "TAPP-SOL"
+      ]
     }
   ],
   "lastRun": {
-    "runAt": "2026-12-27T01:46:37.113Z",
-    "mode": "weekly",
+    "runAt": "2026-12-27T05:26:33.436Z",
+    "mode": "daily",
     "strictCount": 1,
-    "looseCount": 3,
-    "volLooseCount": 2,
+    "looseCount": 2,
+    "volLooseCount": 1,
     "ratioLooseCount": 1,
     "regime": "sepi",
     "recommended": {
