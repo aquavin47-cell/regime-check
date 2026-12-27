@@ -1,22 +1,30 @@
-# Market DLMM — HARIAN — Sabtu, 26 Desember 2026 pukul 13.35 (WIB)
+# Market DLMM — MINGGUAN — Minggu, 27 Desember 2026 pukul 09.46 (WIB)
 
 ```
-Market DLMM — HARIAN — Sabtu, 26 Desember 2026 pukul 13.35 (WIB)
-Kondisi: SEPI (timeframe 30m)
+Market DLMM — MINGGUAN — Minggu, 27 Desember 2026 pukul 09.46 (WIB)
+Hari ini: SEPI (timeframe 30m)
 
-Pool lolos filter:
-- Ketat (vol >= 5000, rasio fee >= 0.3): 2
-- Longgar (vol >= 2000, rasio fee >= 0.1): 5
-- Cuma longgar vol (vol >= 2000): 5
-- Cuma longgar rasio (rasio >= 0.1): 3
+Tren 7 hari terakhir (7 hari tercatat):
+- Hari sepi: 6 | normal: 1 | ramai: 0
+- Pool ketat per hari: min 1, median 2, rata-rata 2, max 3
+  - Min, 20 Des: ketat 3 (normal)
+  - Sen, 21 Des: ketat 2 (sepi)
+  - Sel, 22 Des: ketat 2 (sepi)
+  - Rab, 23 Des: ketat 2 (sepi)
+  - Kam, 24 Des: ketat 2 (sepi)
+  - Jum, 25 Des: ketat 1 (sepi)
+  - Sab, 26 Des: ketat 2 (sepi)
+
+Hari ini:
+- Ketat (vol >= 5000, rasio fee >= 0.3): 1
+- Longgar (vol >= 2000, rasio fee >= 0.1): 3
+- Cuma longgar vol (vol >= 2000): 2
+- Cuma longgar rasio (rasio >= 0.1): 1
 
 Pool teratas yang lolos filter ketat:
-- FMM-SOL (vol $70.234, rasio fee 13.598)
-- TAPP-SOL (vol $7.407, rasio fee 0.441)
+- TAPP-SOL (vol $11.066, rasio fee 0.338)
 
-Dibanding kemarin (Jum, 25 Des): ketat 1 -> 2 (+1), sepi -> sepi.
-
-Rekomendasi hari ini: Hari ini SEPI: cuma sedikit pool yang lolos filter ketat. Kalau mau dilonggarkan, levelnya minVolume 2000 + rasio fee 0.1 (di level itu 5 pool lolos). Tapi JANGAN ubah config tiap hari — pakai rekomendasi mingguan untuk keputusan. Jangan longgarkan gerbang keamanan (wash/rugpull/top-10/bot-holder).
+REKOMENDASI FILTER MINGGU INI: LONGGARKAN ke minVolume 2000 + rasio fee 0.1. Alasan: 6 dari 7 hari terakhir SEPI (median ketat 2 pool). Di level longgar, 3 pool lolos hari ini. Keputusan tetap di tangan kamu — jangan longgarkan gerbang keamanan (wash/rugpull/top-10/bot-holder).
 
 Catatan: ini indikator kondisi, bukan sinyal profit. Hitungan di atas adalah level discovery (sebelum screening mendalam bot: GMGN, narasi, smart wallet, dan gerbang kandidat tunggal).
 ```
