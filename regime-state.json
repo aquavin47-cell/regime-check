@@ -1,27 +1,6 @@
 {
   "history": [
     {
-      "runAt": "2026-12-02T01:56:33.588Z",
-      "mode": "daily",
-      "strictCount": 6,
-      "looseCount": 8,
-      "volLooseCount": 6,
-      "ratioLooseCount": 8,
-      "regime": "normal",
-      "recommended": {
-        "action": "pertahankan",
-        "minVolume": 5000,
-        "minFeeActiveTvlRatio": 0.3
-      },
-      "topPools": [
-        "Warren-SOL",
-        "BUFFETT-SOL",
-        "BUFFETT-SOL",
-        "Warren-USDC",
-        "INFINITE-SOL"
-      ]
-    },
-    {
       "runAt": "2026-12-03T02:14:24.826Z",
       "mode": "daily",
       "strictCount": 1,
@@ -523,15 +502,32 @@
       "topPools": [
         "TAPP-SOL"
       ]
+    },
+    {
+      "runAt": "2026-12-28T05:55:23.593Z",
+      "mode": "daily",
+      "strictCount": 1,
+      "looseCount": 3,
+      "volLooseCount": 2,
+      "ratioLooseCount": 2,
+      "regime": "sepi",
+      "recommended": {
+        "action": "longgarkan",
+        "minVolume": 2000,
+        "minFeeActiveTvlRatio": 0.1
+      },
+      "topPools": [
+        "2027-SOL"
+      ]
     }
   ],
   "lastRun": {
-    "runAt": "2026-12-27T05:26:33.436Z",
+    "runAt": "2026-12-28T05:55:23.593Z",
     "mode": "daily",
     "strictCount": 1,
-    "looseCount": 2,
-    "volLooseCount": 1,
-    "ratioLooseCount": 1,
+    "looseCount": 3,
+    "volLooseCount": 2,
+    "ratioLooseCount": 2,
     "regime": "sepi",
     "recommended": {
       "action": "longgarkan",
@@ -539,7 +535,7 @@
       "minFeeActiveTvlRatio": 0.1
     },
     "topPools": [
-      "TAPP-SOL"
+      "2027-SOL"
     ]
   }
 }
