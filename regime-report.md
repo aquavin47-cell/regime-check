@@ -1,21 +1,26 @@
-# Market DLMM — HARIAN — Senin, 28 Desember 2026 pukul 13.55 (WIB)
+# Market DLMM — HARIAN — Selasa, 29 Desember 2026 pukul 14.54 (WIB)
 
 ```
-Market DLMM — HARIAN — Senin, 28 Desember 2026 pukul 13.55 (WIB)
-Kondisi: SEPI (timeframe 30m)
+Market DLMM — HARIAN — Selasa, 29 Desember 2026 pukul 14.54 (WIB)
+Kondisi: NORMAL (timeframe 30m)
+PERHATIAN: Kondisi berubah: sepi -> normal.
 
 Pool lolos filter:
-- Ketat (vol >= 5000, rasio fee >= 0.3): 1
-- Longgar (vol >= 2000, rasio fee >= 0.1): 3
-- Cuma longgar vol (vol >= 2000): 2
-- Cuma longgar rasio (rasio >= 0.1): 2
+- Ketat (vol >= 5000, rasio fee >= 0.3): 5
+- Longgar (vol >= 2000, rasio fee >= 0.1): 7
+- Cuma longgar vol (vol >= 2000): 5
+- Cuma longgar rasio (rasio >= 0.1): 6
 
 Pool teratas yang lolos filter ketat:
-- 2027-SOL (vol $11.436, rasio fee 6.586)
+- QUANT-SOL (vol $45.154, rasio fee 32.691)
+- OpiumBird-SOL (vol $20.895, rasio fee 4.811)
+- 2027-SOL (vol $14.106, rasio fee 0.659)
+- 2027-SOL (vol $8.272, rasio fee 0.332)
+- IMAGINE-SOL (vol $8.056, rasio fee 0.555)
 
-Dibanding kemarin (Min, 27 Des): ketat 1 -> 1 (0), sepi -> sepi.
+Dibanding kemarin (Sen, 28 Des): ketat 1 -> 5 (+4), sepi -> normal.
 
-Rekomendasi hari ini: Hari ini SEPI: cuma sedikit pool yang lolos filter ketat. Kalau mau dilonggarkan, levelnya minVolume 2000 + rasio fee 0.1 (di level itu 3 pool lolos). Tapi JANGAN ubah config tiap hari — pakai rekomendasi mingguan untuk keputusan. Jangan longgarkan gerbang keamanan (wash/rugpull/top-10/bot-holder).
+Rekomendasi hari ini: Hari ini NORMAL: cukup pilihan pada ambang sekarang. Pertahankan minVolume 5000 + rasio fee 0.3.
 
 Catatan: ini indikator kondisi, bukan sinyal profit. Hitungan di atas adalah level discovery (sebelum screening mendalam bot: GMGN, narasi, smart wallet, dan gerbang kandidat tunggal).
 ```
