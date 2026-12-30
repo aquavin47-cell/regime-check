@@ -1,24 +1,23 @@
-# Market DLMM — HARIAN — Selasa, 29 Desember 2026 pukul 14.54 (WIB)
+# Market DLMM — HARIAN — Rabu, 30 Desember 2026 pukul 13.56 (WIB)
 
 ```
-Market DLMM — HARIAN — Selasa, 29 Desember 2026 pukul 14.54 (WIB)
+Market DLMM — HARIAN — Rabu, 30 Desember 2026 pukul 13.56 (WIB)
 Kondisi: NORMAL (timeframe 30m)
-PERHATIAN: Kondisi berubah: sepi -> normal.
 
 Pool lolos filter:
-- Ketat (vol >= 5000, rasio fee >= 0.3): 5
-- Longgar (vol >= 2000, rasio fee >= 0.1): 7
-- Cuma longgar vol (vol >= 2000): 5
-- Cuma longgar rasio (rasio >= 0.1): 6
+- Ketat (vol >= 5000, rasio fee >= 0.3): 6
+- Longgar (vol >= 2000, rasio fee >= 0.1): 9
+- Cuma longgar vol (vol >= 2000): 7
+- Cuma longgar rasio (rasio >= 0.1): 7
 
 Pool teratas yang lolos filter ketat:
-- QUANT-SOL (vol $45.154, rasio fee 32.691)
-- OpiumBird-SOL (vol $20.895, rasio fee 4.811)
-- 2027-SOL (vol $14.106, rasio fee 0.659)
-- 2027-SOL (vol $8.272, rasio fee 0.332)
-- IMAGINE-SOL (vol $8.056, rasio fee 0.555)
+- AINN-SOL (vol $53.976, rasio fee 4.566)
+- 2027-SOL (vol $19.723, rasio fee 0.601)
+- Max-SOL (vol $12.028, rasio fee 0.425)
+- Snape-SOL (vol $10.352, rasio fee 0.489)
+- Max-SOL (vol $7.948, rasio fee 0.506)
 
-Dibanding kemarin (Sen, 28 Des): ketat 1 -> 5 (+4), sepi -> normal.
+Dibanding kemarin (Sel, 29 Des): ketat 5 -> 6 (+1), normal -> normal.
 
 Rekomendasi hari ini: Hari ini NORMAL: cukup pilihan pada ambang sekarang. Pertahankan minVolume 5000 + rasio fee 0.3.
 
