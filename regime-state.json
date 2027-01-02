@@ -1,25 +1,6 @@
 {
   "history": [
     {
-      "runAt": "2026-12-06T02:05:34.326Z",
-      "mode": "weekly",
-      "strictCount": 3,
-      "looseCount": 5,
-      "volLooseCount": 4,
-      "ratioLooseCount": 4,
-      "regime": "normal",
-      "recommended": {
-        "action": "longgarkan",
-        "minVolume": 2000,
-        "minFeeActiveTvlRatio": 0.1
-      },
-      "topPools": [
-        "STRK-SOL",
-        "STRK-USDC",
-        "P=NIS-SOL"
-      ]
-    },
-    {
       "runAt": "2026-12-07T01:06:03.916Z",
       "mode": "daily",
       "strictCount": 1,
@@ -520,21 +501,44 @@
         "minFeeActiveTvlRatio": 0.1
       },
       "topPools": []
+    },
+    {
+      "runAt": "2027-01-02T05:49:42.340Z",
+      "mode": "daily",
+      "strictCount": 3,
+      "looseCount": 8,
+      "volLooseCount": 5,
+      "ratioLooseCount": 5,
+      "regime": "normal",
+      "recommended": {
+        "action": "pertahankan",
+        "minVolume": 5000,
+        "minFeeActiveTvlRatio": 0.3
+      },
+      "topPools": [
+        "LiveWar-SOL",
+        "CREATE-SOL",
+        "AINN-SOL"
+      ]
     }
   ],
   "lastRun": {
-    "runAt": "2027-01-01T06:27:42.780Z",
+    "runAt": "2027-01-02T05:49:42.340Z",
     "mode": "daily",
-    "strictCount": 0,
-    "looseCount": 4,
-    "volLooseCount": 2,
-    "ratioLooseCount": 0,
-    "regime": "sepi",
+    "strictCount": 3,
+    "looseCount": 8,
+    "volLooseCount": 5,
+    "ratioLooseCount": 5,
+    "regime": "normal",
     "recommended": {
-      "action": "longgarkan",
-      "minVolume": 2000,
-      "minFeeActiveTvlRatio": 0.1
+      "action": "pertahankan",
+      "minVolume": 5000,
+      "minFeeActiveTvlRatio": 0.3
     },
-    "topPools": []
+    "topPools": [
+      "LiveWar-SOL",
+      "CREATE-SOL",
+      "AINN-SOL"
+    ]
   }
 }
